@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently an Eng.D. student at Shandong University (SDU) . I am supervised by Prof. Yuliang Shi.
+I am currently an D.Eng. Candidate at Shandong University (SDU) . I am supervised by Prof. Yuliang Shi.
 
 My research interests are primarily focused on Multimodal Sentiment Analysis and Multimodal Medicine.
 
@@ -45,7 +45,7 @@ _2024 IEEE International Conference on Multimedia and Expo (ICME2024) (CCF-B)_
 - *2023.12* The third prize scholarship of Postgraduate, Shandong Normal Universuty.
 
 # 📖 Educations
-- *2025.09 - now*, Eng.D., Software Engineering, School of Software, Shandong University. 
+- *2025.09 - now*, D.Eng. Student, Software Engineering, School of Software, Shandong University. 
 - *2022.08 - 2025.06*, M.Eng., Information and Communications Engineering, School of Information Science and Engineering, Shandong Normal University.
 - *2016.09 - 2020.06*, B.Eng., Communications Engineering, School of Information Science and Engineering, Shandong Normal University. 
 
